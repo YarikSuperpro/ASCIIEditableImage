@@ -1,0 +1,13 @@
+Roboto Mono Regular
+Copyright 2015 Google Inc. All Rights Reserved.
+Licensed under the Apache License,Version 2.0;see FONT-LICENSE.txt.
+
+This project converts the ASCII glyphs to 32x64 grayscale bitmap cells and embeds the final A8 buffer directly in generated Luau source. These are modified representations of the original font.
+
+Font and accompanying Apache-2.0 license were obtained from:
+https://github.com/chrissimpkins/codeface/tree/40538ae5ffee793c98355b2c03c30130aed51932/fonts/roboto-mono
+Font download:
+https://raw.githubusercontent.com/chrissimpkins/codeface/40538ae5ffee793c98355b2c03c30130aed51932/fonts/roboto-mono/RobotoMono-Regular.ttf
+SHA256:C7AB2D73CF7D538FACE08BCDDE95B928CE609A970237C8811CA3C76059C8BB2F
+
+Use this specific Apache-2.0 release when rebuilding;later Roboto Mono releases may use another license.
